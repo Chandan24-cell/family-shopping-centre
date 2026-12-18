@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { storeConfig } from "@/config/store";
+export const metadata: Metadata = { title: "About us" };
+export default function AboutPage() { return <main className="container-main min-h-[55vh] py-20"><p className="mb-4 text-xs tracking-[0.3em] text-[#888]">OUR STORY</p><h1 className="max-w-3xl font-editorial text-5xl leading-tight md:text-7xl">Style and everyday essentials for the whole family.</h1><p className="mt-8 max-w-2xl text-base leading-8 text-[#666]">{storeConfig.name} is a local family store at {storeConfig.location.streetAddress}, bringing together clothing, accessories and everyday favourites. We believe shopping should feel personal, useful and welcoming.</p><p className="mt-5 max-w-2xl text-base leading-8 text-[#666]">Explore the collection online, then get in touch or visit us in person. Our team is happy to help you find the right fit.</p></main>; }

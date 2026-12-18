@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title description">
+  <title id="title">Product image coming soon</title>
+  <desc id="description">A simple Family Shopping Centre product image placeholder.</desc>
+  <rect width="800" height="1000" fill="#eeece7" />
+  <g fill="none" stroke="#c7b99b" stroke-width="8">
+    <path d="M270 370h260l30 350H240l30-350Z" />
+    <path d="M325 380v-55a75 75 0 0 1 150 0v55" />
+  </g>
+  <text x="400" y="570" fill="#111" font-family="Georgia,serif" font-size="66" text-anchor="middle" letter-spacing="8">FSC</text>
+  <text x="400" y="625" fill="#777" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" letter-spacing="4">IMAGE COMING SOON</text>
+</svg>

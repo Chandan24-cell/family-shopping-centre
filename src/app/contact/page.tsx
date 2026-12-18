@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import { storeConfig } from "@/config/store";
+import { whatsappUrl } from "@/lib/whatsapp";
+export const metadata: Metadata = { title: "Contact" };
+export default function ContactPage() { const whatsappNumbers = [storeConfig.whatsapp.primary, storeConfig.whatsapp.secondary]; return <main className="container-main min-h-[55vh] py-20"><p className="mb-4 text-xs tracking-[0.3em] text-[#888]">WE ARE HERE TO HELP</p><h1 className="font-editorial text-5xl md:text-7xl">Get in touch.</h1><p className="mt-6 max-w-lg text-sm leading-7 text-[#666]">Questions about sizing, availability or visiting? Send us a message and our team will be glad to help.</p><div className="mt-10 flex flex-wrap gap-4">{storeConfig.phones.map((phone, index) => <a key={phone} className="border border-black px-6 py-4 text-sm hover:bg-black hover:text-white" href={whatsappUrl("Hello, I have a question about your store.", whatsappNumbers[index])}>WhatsApp {phone}</a>)}</div><p className="mt-10 text-sm leading-7 text-[#666]">{storeConfig.location.streetAddress}</p></main>; }

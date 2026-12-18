@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 620 180">
+  <title>Family Shopping Centre</title>
+  <g fill="#FFFFFF">
+    <text x="310" y="82"
+          text-anchor="middle"
+          font-family="Baskerville, Georgia, serif"
+          font-size="76"
+          letter-spacing="5">
+      FAMILY
+    </text>
+    <path d="M110 108 H510"
+          stroke="#FFFFFF"
+          stroke-width="1"/>
+    <text x="310" y="148"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="25"
+          letter-spacing="8">
+      SHOPPING CENTRE
+    </text>
+  </g>
+</svg>
