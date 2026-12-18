@@ -23,8 +23,18 @@ function getClientIp(request: Request) {
     return "local-development";
   }
 
-  // Trust the forwarded client IP only on Vercel, where
-  // the platform overwrites the header.
+  // Netlify supplies the connecting client's IP in this header.
+  if (process.env.CLIENT_IP_PROVIDER === "netlify") {
+    const candidate = request.headers
+      .get("x-nf-client-connection-ip")
+      ?.trim();
+
+    if (candidate && isIP(candidate)) {
+      return candidate;
+    }
+  }
+
+  // Preserve Vercel support for deployments using Vercel.
   if (process.env.CLIENT_IP_PROVIDER === "vercel") {
     const candidate = request.headers
       .get("x-forwarded-for")
